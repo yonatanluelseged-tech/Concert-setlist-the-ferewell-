@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Concert Setlist The Farewell Tour</title>
+    <style>
+        /* Simple beginner CSS */
+        body { 
+            background-color: orange; font-family: "Trebuchet MS", sans-serif; margin: 0; padding: 40px;
+        }
+
+        .main-page {
+            background-color: white; width: 800px; margin: 0 auto; padding: 30px;border: 20px solid transparent;border-image: url('image_d16944.jpg') 30 round;
+        }
+
+        header, .nav-container, footer { 
+            text-align: center; 
+        }
+
+        h1 { color: darkred; text-decoration: underline; }
+
+        /* Main content text spacing */
+        .content-section {
+            line-height: 1.6; color: black; margin-bottom: 30px;
+        }
+
+        table {
+            width: 100%; border-collapse: collapse; margin-top: 20px; margin-bottom: 30px;
+        }
+
+        table, th, td { 
+            border: 2px solid orange; 
+        }
+
+        th { 
+            background-color: orange; color: white; padding: 10px; 
+        }
+
+        td { 
+            padding: 10px; text-align: left; background-color: ivory;
+        }
+
+        /* Navigation styling - Moved to bottom and sideward */
+        .nav-container { 
+            background-color: lightgray; padding: 15px; margin-top: 40px; border: 1px solid black;
+        }
+
+        .nav-container a { 
+            display: inline-block; /* This makes them sideward/side-by-side */color: blue; text-decoration: underline; margin: 0 20px; font-weight: bold; 
+        }
+
+        footer { 
+            margin-top: 20px; border-top: 1px solid gray; padding-top: 10px; font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-page">
+        <header>
+            <h1>Concert Setlist - The Farewell Tour</h1>
+            <h2>Final concert songs for a fictional 90s band</h2>
+        </header>
+
+        <div class="content-section">
+            <p>
+                This website shows the farewell tour setlist for a fictional 90s band. 
+                It lists the songs that will be performed during their final concert.
+            </p>
+
+            <h3>Setlist Table</h3>
+            <table>
+                <tr>
+                    <th>Song Number</th>
+                    <th>Song Title</th>
+                    <th>Album</th>
+                    <th>Year</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Midnight Streets</td>
+                    <td>Neon Nights</td>
+                    <td>1993</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Broken Radio</td>
+                    <td>Static Dreams</td>
+                    <td>1995</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>City Lights</td>
+                    <td>Neon Nights</td>
+                    <td>1993</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Last Goodbye</td>
+                    <td>Final Echo</td>
+                    <td>1999</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Electric Heart</td>
+                    <td>Static Dreams</td>
+                    <td>1995</td>
+                </tr>
+            </table>
+
+            <h3>Tour Information</h3>
+            <p>
+                This is the band's final tour. After many years of performing, 
+                this is the last chance for fans to see them live. 
+                You can see the last performance setlist here on this page.
+            </p>
+        </div>
+
+        <div class="nav-container">
+            <a href="#">Home</a>
+            <a href="https://www.setlist.fm" target="_blank">Setlist</a>
+            <a href="mailto:yonatanluelseged@gmail.com">Contact</a>
+        </div>
+
+        <footer>
+            <p>Grade 11 Web Design Assignment</p>
+            <p>Created by: <b>Yonatan Luelseged</b></p>
+        </footer>
+    </div>
+
+</body>
+</html>
